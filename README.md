@@ -1,16 +1,13 @@
-# React + Vite
+# Devoir React - Navigation & Routes
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+### 1. Accueil
+<img src="./Capture d'écran 2026-12-05 093458.png" alt="Accueil" />
 
-Currently, two official plugins are available:
+### 2. À propos
+<img src="./Capture d'écran 2026-12-05 093531.png" alt="À propos" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### 3. Contact
+<img src="./Capture d'écran 2026-12-05 093555.png" alt="Contact" />
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### 4. Page 404
+<img src="./NOM_IMAGE_4.png" alt="Page 404" />
